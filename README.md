@@ -12,7 +12,7 @@ figstyle.py           plot settings
 
 ## Running
 
-The data are in GEO (<GEO accession>). Put all files of the series and its samples in `geo/` in this repository and run `build_from_geo.ipynb` from the repository root. It writes:
+The data are in GEO (GSE355955). Put all files of the series and its samples in `geo/` in this repository and run `build_from_geo.ipynb` from the repository root. It writes:
 
 | File | From |
 | --- | --- |
@@ -27,7 +27,7 @@ Notebooks 00 and 01 are kept as a record of how the clusters and cell types were
 - mouse: 02 to 06 in order (06 also reads the results of 03 and 04)
 - human: 02, 03, `Rscript aux_downsample_fibroblast.R`, 04
 
-For `dystroglycan_image_analysis/dystroglycan_violin.ipynb`, download `dystroglycan_vascular_area_fraction.csv` from the BioImage Archive (<BioImage Archive accession>) into the same folder. Each row is one ROI (one vessel):
+For `dystroglycan_image_analysis/dystroglycan_violin.ipynb`, download `dystroglycan_vascular_area_fraction.csv` from the BioImage Archive (S-BIAD4450) into the same folder. Each row is one ROI (one vessel):
 
 - `group`: SF, C-ion or X-ray
 - `roi`: number of the ROI within the group (numbers do not correspond between groups)
