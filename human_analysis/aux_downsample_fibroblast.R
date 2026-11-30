@@ -3,7 +3,7 @@ library(Seurat)
 library(DropletUtils)
 
 here <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))))
-counts_dir <- file.path(here, "data", "fibroblast_counts")
+counts_dir <- file.path(dirname(here), "human_analysis_data", "fibroblast_counts")
 res <- file.path(here, "results", "03_fibroblast_vs_SF", "downsampled")
 dir.create(res, showWarnings = FALSE, recursive = TRUE)
 

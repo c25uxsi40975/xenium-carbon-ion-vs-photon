@@ -16,8 +16,8 @@ The data are in GEO (<GEO accession>). Put all files of the series and its sampl
 
 | File | From |
 | --- | --- |
-| `*_analysis/data/integrated_*_annotated.zarr` | `integrated_*_annotated.h5ad` |
-| `*_analysis/data/integrated_*_preprocessed.zarr` | `integrated_*_annotated.h5ad`, without the cell types and other results of 01 |
+| `*_analysis_data/integrated_*_annotated.zarr` | `integrated_*_annotated.h5ad` |
+| `*_analysis_data/integrated_*_preprocessed.zarr` | `integrated_*_annotated.h5ad`, without the cell types and other results of 01 |
 | `*_analysis/results/00_preprocess_and_cluster/qc_per_cell_before.parquet` | `human_qc_per_cell_before.parquet`, `mouse_qc_per_cell_before.parquet` |
 | `mouse_analysis/results/00_preprocess_and_cluster/roi_numbers.csv` | `mouse_roi_numbers.csv` |
 | `xenium_data_*/integrated/integrated_*.zarr` | `integrated_*.h5ad` and the files of each sample (images, cell and nucleus outlines, transcripts) |
@@ -33,7 +33,7 @@ The data are in GEO (<GEO accession>). Put all files of the series and its sampl
 - `roi`: number of the ROI within the group (numbers do not correspond between groups)
 - `area_fraction_pct`: β-dystroglycan-positive area as a percentage of the vessel wall area, measured with MIPAR
 
-Notebooks write to `data/` and `results/<notebook>/`.
+Notebooks write to `*_analysis_data/` and `results/<notebook>/`.
 
 ## Environment
 
