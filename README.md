@@ -40,7 +40,14 @@ For `dystroglycan_image_analysis/dystroglycan_violin.ipynb`, download `dystrogly
 
 The notebook uses only `group` and `area_fraction_pct`.
 
-Notebooks write to `*_analysis_data/` and `results/<notebook>/`.
+Notebooks write to `*_analysis_data/` and `results/<notebook>/`. The figure panels are written as PDF and PNG, with file names that start with the panel number (`Ex`: Extended Data):
+
+| Panels | Notebook | Output folder |
+| --- | --- | --- |
+| 1b–i, 2a–f, Ex1, Ex2 | `mouse_analysis/06_figures.ipynb` | `mouse_analysis/results/06_figures/` |
+| 5a–d, Ex3 | `human_analysis/04_figures.ipynb` | `human_analysis/results/04_figures/` |
+
+The β-dystroglycan violin plot and its statistics are written to `dystroglycan_image_analysis/results/dystroglycan_violin/`.
 
 ## Environment
 
