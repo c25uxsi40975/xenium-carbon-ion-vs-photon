@@ -69,7 +69,7 @@ HUMAN_CELL_COLORS = {
 def palette(categories):
     return [CELL_COLORS.get(c, LIGHTGREY) for c in categories]
 
-CONDITION = {"Xray_Late": "Xray Late", "Cion_Late": "C-ion Late", "Xray_Under": "Xray Under", "gamma": "γ-ray", "Cion": "C-ion"}
+CONDITION = {"gamma": "γ-ray", "Cion": "C-ion"}
 
 def label(x):
     return CONDITION.get(x, x)
